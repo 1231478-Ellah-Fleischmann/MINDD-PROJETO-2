@@ -1,0 +1,30 @@
+# Mineração de Dados - Projeto 2
+
+**Previsão day-ahead da procura de carregamento de veículos elétricos**
+
+ISEP - Mestrado em Engenharia Informática | Ano letivo 2026/2027, 1.º semestre
+
+| Número | Nome |
+|---|---|
+| 1231478 | Ellah Fleischmann |
+| 1230806 | Inês Martinho |
+
+## Objetivo
+
+Prever o número de sessões de carregamento que começam em cada uma das próximas 24 horas, para a rede completa e para cada um dos três distritos (Nanhu, Tongxiang e Xiuzhou), com previsões emitidas todos os dias às 23:00.
+
+Dados: *China EV Charging Dataset* (Zhang et al., 2025).
+
+## Estrutura do repositório
+
+| Ficheiro | Conteúdo |
+|---|---|
+| `task1.ipynb` | **Task 1** - Construção das séries horárias, análise exploratória e protocolo de previsão e avaliação |
+| `task2.ipynb` | **Task 2** - Modelos estatísticos (Holt-Winters, SARIMA e SARIMAX) |
+| `task3.ipynb` | **Task 3** - Modelos de aprendizagem automática (Ridge, Random Forest e Gradient Boosting) |
+| `data/` | Dados (não incluídos no repositório, ver abaixo) |
+
+## Como executar
+
+1. Colocar o ficheiro `Charging_Data.csv` na pasta `data/` (não está no repositório por ter cerca de 82 MB).
+2. Instalar as bibliotecas:
