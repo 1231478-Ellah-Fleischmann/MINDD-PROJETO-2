@@ -28,6 +28,6 @@ Dados: *China EV Charging Dataset* (Zhang et al., 2025).
 
 1. Colocar o ficheiro `Charging_Data.csv` na pasta `data/` (não está no repositório por ter cerca de 82 MB).
 2. Instalar as bibliotecas:
-   pip install numpy pandas matplotlib scipy statsmodels scikit-learn
-3. Correr os notebooks por ordem (task1 → task2 → task3), de cima a baixo, num kernel limpo.
+      pip install numpy pandas matplotlib scipy statsmodels scikit-learn tensorflow
+3. Correr os notebooks por ordem (task1 → task2 → task3 → task4), de cima a baixo, num kernel limpo.
    O SARIMAX da Task 2 demora cerca de 5 minutos por série.
